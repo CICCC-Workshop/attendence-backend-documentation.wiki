@@ -66,8 +66,6 @@ request body sample
 ### sign up with Google
 * endpoint: `/google-signup`
 * method: "POST"
-* notes
-  * authorization header needed
 
 request body sample
 ```
