@@ -28,6 +28,8 @@ request body sample
 ### forgot password
 * endpoint: `/forgot-password/:token`
 * method: "POST"
+* notes
+  * used inside email
 
 request body sample
 ```
