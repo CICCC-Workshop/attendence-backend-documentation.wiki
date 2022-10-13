@@ -55,6 +55,10 @@ request body sample
 * endpoint: `/new-password`
 * method: "POST"
 
+request query params
+```
+token: token in the link sent with email
+```
 request body sample
 ```
 {
