@@ -1,0 +1,99 @@
+## Auth Endpoints
+### sign up
+* endpoint: `/api/auth/signup`
+* method: "POST"
+
+request body sample
+```
+{
+    "username": "john1234"
+    "full_name": "john doe",
+    "email": "jd@test.com",
+    "password": "jd123456"
+}
+```
+
+### login
+* endpoint: `/api/auth/login`
+* method: "POST"
+
+request body sample
+```
+{
+    "email": "jd@test.com",
+    "password": "jd123456"
+}
+```
+
+### forgot password
+* endpoint: `/forgot-password/:token`
+* method: "POST"
+
+request body sample
+```
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+}
+```
+
+### reset password
+* endpoint: `/forgot-password/:token`
+* method: "POST"
+
+request body sample
+```
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+}
+```
+
+### create new password
+* endpoint: `/new-password`
+* method: "POST"
+
+request body sample
+```
+{
+    "_id": "633210456e4b9c4aacf9a451", // user id
+    "password", "john4321" // new password
+}
+```
+
+### sign up with Google
+* endpoint: `/google-signup`
+* method: "POST"
+* notes
+  * authorization header needed
+
+request body sample
+```
+{
+    "email": "jd@test.com"
+    "accessToken": "token from google"
+}
+```
+
+### login with Google
+* endpoint: `/google-login`
+* method: "POST"
+
+request body sample
+```
+{
+    "email": "jd@test.com"
+    "accessToken": "token from google"
+}
+```
+
+### set password (after signup with Google)
+* endpoint: `/google-login`
+* method: "POST"
+* notes
+  * authorization header needed
+
+request body sample
+```
+{
+    "email": "jd@test.com"
+    "newPassword": "jD123456"
+}
