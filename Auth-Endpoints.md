@@ -26,21 +26,23 @@ request body sample
 ```
 
 ### forgot password
-* endpoint: `/forgot-password/:token`
+* endpoint: `/forgot-password`
 * method: "POST"
 * notes
-  * used inside email
+  * request sent from forgot-password form
 
 request body sample
 ```
 {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+    "email": "jd@test.com"
 }
 ```
 
 ### reset password
 * endpoint: `/forgot-password/:token`
 * method: "POST"
+* notes
+  * used inside email
 
 request body sample
 ```
