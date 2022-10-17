@@ -106,3 +106,24 @@ response body sample
 * request body
   * (Content-type: form-data)
   * key name: `photo`
+
+response body sample
+```
+{
+    "message": "user photo is updated successfully!!",
+    "user": {
+        "social": {
+            "discord": "mydiscordlink",
+            "slack": "myslacklink",
+            "linkedin": "mylinkedlink"
+        },
+        "_id": "634ddaef40c3dec238f24281",
+        "email": "jd@test.email",
+        "role": [],
+        "__v": 0,
+        "full_name": "john doe",
+        "current_program": "WMAD",
+        "photo": "http://res.cloudinary.com/thepathandfilenamefortheupdatedimage.jpg"
+    }
+}
+```
