@@ -81,6 +81,22 @@ request body sample
     }",
 }
 ```
+response body sample
+```
+{
+    "social": {
+        "discord": "mydiscordlink",
+        "slack": "myslacklink",
+        "linkedin": "mylinkedlink"
+    },
+    "_id": "634ddaef40c3dec598f24281",
+    "email": "ryosoma12.22@gmail.com",
+    "role": [],
+    "__v": 0,
+    "full_name": "john doe",
+    "current_program": "WMAD"
+}
+```
 
 ### update user photo
 * endpoint: `/api/user/update-photo`
