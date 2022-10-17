@@ -90,7 +90,7 @@ response body sample
         "linkedin": "mylinkedlink"
     },
     "_id": "634ddaef40c3dec598f24281",
-    "email": "ryosoma12.22@gmail.com",
+    "email": "jd@test.email",
     "role": [],
     "__v": 0,
     "full_name": "john doe",
