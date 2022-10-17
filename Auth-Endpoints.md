@@ -156,7 +156,7 @@ response body sample
 ```
 
 ### set password (after signup with Google)
-* endpoint: `/google-login`
+* endpoint: `/set-password`
 * method: "POST"
 * notes
   * authorization header needed
@@ -164,14 +164,13 @@ response body sample
 request body sample
 ```
 {
-    "email": "jd@test.com",
     "newPassword": "jD123456"
 }
 ```
 response body sample
 ```
 {
-    "message": "Password is successfuly created",
+    "message": "Password is successfully created",
     "result": {
         "_id": "634ddaef40c3dgrg598f24281",
         "password": "$2b$10$TPsuKFYVoMrJjAGzlKfjoi4edg3wUEhDCFt435GrNVnq1lzlJ7Gz8tUK",
