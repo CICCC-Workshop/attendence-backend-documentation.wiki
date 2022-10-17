@@ -115,6 +115,20 @@ request body sample
     "accessToken": "token from google"
 }
 ```
+response body sample
+```
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzRkZGFlZjQwYzNkZWM1OThmMjQyODEiLCJpYXQiOjE2NjYwNDY3MDMsImV4cCI6MTY4MzMyNjcwM30._ZnHHY7yMk96vNYgesfK2GP2B3PYuRsEtIE23KhBmJQ",
+    "expiresIn": "17280000000",
+    "message": "User created!",
+    "result": {
+        "email": "jd@test.com",
+        "role": [],
+        "_id": "634ddaef40c3dgrg598f24281",
+        "__v": 0
+    }
+}
+```
 
 ### login with Google
 * endpoint: `/google-login`
