@@ -12,6 +12,21 @@ request body sample
     "password": "jd123456"
 }
 ```
+response body sample
+```
+{
+    "message": "User created!",
+    "result": {
+        "username": "john1234",
+        "full_name": "john doe",
+        "password": "$2b$10$TNgORatbX9i5.eZGqGIrWuT2FBEDHaF5xdy2nBafSV2f/jHJ9dyii",
+        "email": "jd@test.com",
+        "role": [],
+        "_id": "634ddfoij44e2682cdcd7196",
+        "__v": 0
+    }
+}
+```
 
 ### login
 * endpoint: `/api/auth/login`
