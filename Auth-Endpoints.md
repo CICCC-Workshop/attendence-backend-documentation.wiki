@@ -39,6 +39,15 @@ request body sample
     "password": "jd123456"
 }
 ```
+response body sample
+```
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzQ4YmFjY2Y1NmY4YjdiNjNiNDcxYTAiLCJpYXQiOjE2NjYwNDQzMzYsImV4cCI6MTY4MzMyNDMzNn0.nqvXMa-MwVJOktCPE1CuOEoOdmmuF_a2FFeW8Dm55iY",
+    "expiresIn": "17280000000",
+    "userId": "6348baccf56f8b7b63b471a0",
+    "email": "ryosoma12.22@gmail.com"
+}
+```
 
 ### forgot password
 * endpoint: `/forgot-password`
@@ -52,12 +61,19 @@ request body sample
     "email": "jd@test.com"
 }
 ```
+response body sample
+```
+{
+    "message": "email successfully sent"
+}
+```
 
 ### reset password
 * endpoint: `/forgot-password/:token`
 * method: "POST"
 * notes
   * used inside email
+  * user gets redirected on success
 
 request body sample
 ```
@@ -79,6 +95,12 @@ request body sample
 {
     "_id": "633210456e4b9c4aacf9a451", // user id
     "password", "john4321" // new password
+}
+```
+response body sample
+```
+{
+    "message": "success"
 }
 ```
 
