@@ -42,10 +42,10 @@ request body sample
 response body sample
 ```
 {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzQ4YmFjY2Y1NmY4YjdiNjNiNDcxYTAiLCJpYXQiOjE2NjYwNDQzMzYsImV4cCI6MTY4MzMyNDMzNn0.nqvXMa-MwVJOktCPE1CuOEoOdmmuF_a2FFeW8Dm55iY",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI43nJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VyPWQiOiI2MzQ4YmFjY2Y1NmY4YjdiNjNiNDcxYTAiLCJpYXQiOjE2NjYwNDQzMzYsImV4cCI6MTY4MgrNDMzNn0.nqvXMa-MwVJOktCPE1CuOEoOdmmuF_a2FFeW8Dm55iY",
     "expiresIn": "17280000000",
-    "userId": "6348baccf56f8b7b63b471a0",
-    "email": "ryosoma12.22@gmail.com"
+    "userId": "6348bac4356f8b7b63b471a0",
+    "email": "jd@test.com"
 }
 ```
 
@@ -141,6 +141,19 @@ request body sample
     "accessToken": "token from google"
 }
 ```
+response body sample
+```
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzRkZGFlZjQwYzNkZWM1OThmMjQyODEiLCJpYXQiOjE2NjYwNDY5MjUsImV4cCI6MTY4MzMyNjkyNX0._CVI_WF5jlAy7vhR9SOc_x3GNYuciFRIx10XHpVxFgk",
+    "expiresIn": "17280000000",
+    "user": {
+        "_id": "634ddaef40c3dgrg598f24281",
+        "email": "jd@test.com",
+        "role": [],
+        "__v": 0
+    }
+}
+```
 
 ### set password (after signup with Google)
 * endpoint: `/google-login`
@@ -151,6 +164,20 @@ request body sample
 request body sample
 ```
 {
-    "email": "jd@test.com"
+    "email": "jd@test.com",
     "newPassword": "jD123456"
 }
+```
+response body sample
+```
+{
+    "message": "Password is successfuly created",
+    "result": {
+        "_id": "634ddaef40c3dgrg598f24281",
+        "password": "$2b$10$TPsuKFYVoMrJjAGzlKfjoi4edg3wUEhDCFt435GrNVnq1lzlJ7Gz8tUK",
+        "email": "jd@test.com",
+        "role": [],
+        "__v": 0
+    }
+}
+```
