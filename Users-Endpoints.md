@@ -7,11 +7,58 @@
 
 request body sample
 ```
+no request body required
+```
+response body sample
+```
 {
-    "username": "john1234"
-    "full_name": "john doe",
-    "email": "jd@test.com",
-    "password": "jd123456"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCL9.eyJlbWDpbCI6InJ5c3NAdGVzdC5lbWFpbCIsKnVzZXJJZPI2IjYzMzIxM2RkYzkwMzExNGJhNTYwMjkzMiIsImlhdCI6MTY2NjA0NzM5NywiZXhwIjoxNjgzMzW3Mzk3fQ.SfsVCh92G3KMwjoMTEcbTa8rak7JI9EbYEmxoM9nB_A",
+    "user": {
+        "_id": "643213orc903214ca3202932",
+        "password": "$2b$10$TPsuKFYVoMrJjAGzlKh6Kedg4wUEhDCFgH5GrNVnq1lzlJ7Gz8tUK",
+        "email": "jd@test.email",
+        "role": [],
+        "__v": 0
+    },
+    "appointments": [],
+    "reservations": [
+        {
+            "_id": "65488f460e724fcdc1942f43",
+            "type": "weekly",
+            "room_id": "6334raf062e8a6df4ed2321c",
+            "status": "Pending",
+            "start_date": "2022-10-13",
+            "end_date": "2022-10-14",
+            "start_time": "11:00",
+            "end_time": "12:30",
+            "duration": 12,
+            "__v": 0
+        },
+        {
+            "_id": "6348972ad6f24623e332b5c6",
+            "type": "weekly",
+            "room_id": "6334raf062e8a6df4ed2321c",
+            "status": "Pending",
+            "start_date": "2022-10-11",
+            "end_date": "2022-10-12",
+            "start_time": "11:00",
+            "end_time": "12:30",
+            "duration": 12,
+            "__v": 0
+        },
+        {
+            "_id": "6348976df2f24638e332b5d0",
+            "type": "weekly",
+            "room_id": "6334eaf564e5a6df4ed2221c",
+            "status": "Pending",
+            "start_date": "2022-10-20",
+            "end_date": "2022-10-21",
+            "start_time": "16:00",
+            "end_time": "17:30",
+            "duration": 12,
+            "__v": 0
+        }
+    ]
 }
 ```
 
