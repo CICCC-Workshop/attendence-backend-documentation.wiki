@@ -141,6 +141,33 @@ response data sample
   - authorization header needed
   - success only when user's role is Coordinator
 
+request body sample
+```json
+{
+    "name": "changed room", 
+    "type": "changed type", 
+    "floor": 2, 
+    "description":"changed description",
+    "total_seat":"15"
+}
+````
+
+response body sample
+```json
+{
+    "room": {
+        "_id": "6335e24c64e8a6df4ed2223f",
+        "name": "changed room",
+        "type": "changed type",
+        "floor": 2,
+        "description": "changed description",
+        "picture_url": "https://trtrtewfergregertyuifghj.jpg",
+        "total_seats": 20
+    },
+    "message": "room is updated successfully!!!"
+}
+```
+
 
 ### delete room
 - endpoint: `/api/rooms/:roomId`
