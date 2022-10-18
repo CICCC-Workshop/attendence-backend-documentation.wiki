@@ -77,13 +77,43 @@ response body sample
 - method:"POST"
 - notes
   - authorization header needed
-  
+  - success only when user's role is Coordinator
+
+request body sample
+```json
+ {
+    "name": "Amazon room ~ 1st Floor",
+    "type": "classroom",
+    "floor": 1,
+    "description": "This class location is at first floor and next to elevator.",
+    "picture_url": "",
+    "total_seats": 30
+}
+```
+
+response body sample
+```json
+{
+    "room": {
+        "name": "Amazon room ~ 1st Floor",
+        "type": "classroom",
+        "floor": 1,
+        "description": "This class location is at first floor and next to elevator.",
+        "picture_url": "",
+        "total_seats": 30,
+        "_id": "634efde4d2f77d4b2461dcb4",
+        "__v": 0
+    },
+    "message": "room is created successfully!!!"
+}
+```
 
 ### change room's photo
 - endpoint: `/api/rooms/:roomId/update-photo`
 - method:"POST"
 - notes
   - authorization header needed
+  - success only when user's role is Coordinator
   - send image to server by FormData and the keyname should be `photo`
 
 
@@ -109,9 +139,20 @@ response data sample
 - method:"PUT"
 - notes
   - authorization header needed
+  - success only when user's role is Coordinator
+
 
 ### delete room
 - endpoint: `/api/rooms/:roomId`
 - method:"DELETE"
 - notes
   - authorization header needed
+  - success only when user's role is Coordinator
+
+
+response body sample
+```json
+{
+    "message": "room is deleted successfully!"
+}
+```
