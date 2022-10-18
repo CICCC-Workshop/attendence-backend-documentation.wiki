@@ -77,17 +77,6 @@ response body sample
 
 request body sample
 ```
-// weekly
-{
-    "roomId": "6335e24c64e8a6df4ed2223f",
-    "type": "weekly",
-    "startDate": "2022-10-03",
-    "endDate": "2022-10-07",
-    "startTime": "11:00",
-    "endTime": "12:30",
-    "duration": 12 //the number of weeks
-}
-// non_weekly
 {
     "room_id": "6335e24c64e8a6df4ed2223f",
     "type": "non_weekly",
