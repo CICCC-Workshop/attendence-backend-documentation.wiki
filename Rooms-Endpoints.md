@@ -1,3 +1,14 @@
+## Room Model
+```js
+{
+  name: String,
+  type: String,
+  floor: Number,
+  description: String,
+  picture_url: String,
+  total_seats: Number,
+}
+```
 ## Rooms Endpoints
 ### get all rooms 
 - endpoint: `/api/rooms/`
