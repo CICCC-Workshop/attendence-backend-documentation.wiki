@@ -6,7 +6,7 @@
   * authorization header needed
 
 response body sample
-```
+```json
 [
     {
         "_id": "63488f660e724fcdc1942f73",
@@ -41,7 +41,7 @@ response body sample
   * authorization header needed
 
 response body sample
-```
+```json
 [
     {
         "_id": "63488f660e724fcdc1942f73",
@@ -76,7 +76,7 @@ response body sample
   * authorization header needed
 
 request body sample
-```
+```json
 {
     "room_id": "6335e24c64e8a6df4ed2223f",
     "type": "non_weekly",
@@ -95,7 +95,7 @@ request body sample
   * authorization header needed
 
 response body example
-```
+```json
 {
     "message": "reservation is now confirmed",
     "reservation": {
@@ -120,7 +120,7 @@ response body example
   * authorization header needed
 
 response body example
-```
+```json
 {
     "message": "reservation is now canceled",
     "reservation": {
