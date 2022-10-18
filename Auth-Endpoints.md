@@ -4,7 +4,7 @@
 * method: "POST"
 
 request body sample
-```
+```json
 {
     "username": "john1234"
     "full_name": "john doe",
@@ -13,7 +13,7 @@ request body sample
 }
 ```
 response body sample
-```
+```json
 {
     "message": "User created!",
     "result": {
@@ -33,14 +33,14 @@ response body sample
 * method: "POST"
 
 request body sample
-```
+```json
 {
     "email": "jd@test.com",
     "password": "jd123456"
 }
 ```
 response body sample
-```
+```json
 {
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI43nJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VyPWQiOiI2MzQ4YmFjY2Y1NmY4YjdiNjNiNDcxYTAiLCJpYXQiOjE2NjYwNDQzMzYsImV4cCI6MTY4MgrNDMzNn0.nqvXMa-MwVJOktCPE1CuOEoOdmmuF_a2FFeW8Dm55iY",
     "expiresIn": "17280000000",
@@ -56,13 +56,13 @@ response body sample
   * request sent from forgot-password form
 
 request body sample
-```
+```json
 {
     "email": "jd@test.com"
 }
 ```
 response body sample
-```
+```json
 {
     "message": "email successfully sent"
 }
@@ -76,7 +76,7 @@ response body sample
   * user gets redirected on success
 
 request body sample
-```
+```json
 {
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 }
@@ -91,14 +91,14 @@ request query params
 token: token in the link sent with email
 ```
 request body sample
-```
+```json
 {
     "_id": "633210456e4b9c4aacf9a451", // user id
     "password", "john4321" // new password
 }
 ```
 response body sample
-```
+```json
 {
     "message": "success"
 }
@@ -109,14 +109,14 @@ response body sample
 * method: "POST"
 
 request body sample
-```
+```json
 {
     "email": "jd@test.com"
     "accessToken": "token from google"
 }
 ```
 response body sample
-```
+```json
 {
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzRkZGFlZjQwYzNkZWM1OThmMjQyODEiLCJpYXQiOjE2NjYwNDY3MDMsImV4cCI6MTY4MzMyNjcwM30._ZnHHY7yMk96vNYgesfK2GP2B3PYuRsEtIE23KhBmJQ",
     "expiresIn": "17280000000",
@@ -135,14 +135,14 @@ response body sample
 * method: "POST"
 
 request body sample
-```
+```json
 {
     "email": "jd@test.com"
     "accessToken": "token from google"
 }
 ```
 response body sample
-```
+```json
 {
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzRkZGFlZjQwYzNkZWM1OThmMjQyODEiLCJpYXQiOjE2NjYwNDY5MjUsImV4cCI6MTY4MzMyNjkyNX0._CVI_WF5jlAy7vhR9SOc_x3GNYuciFRIx10XHpVxFgk",
     "expiresIn": "17280000000",
@@ -162,13 +162,13 @@ response body sample
   * authorization header needed
 
 request body sample
-```
+```json
 {
     "newPassword": "jD123456"
 }
 ```
 response body sample
-```
+```json
 {
     "message": "Password is successfully created",
     "result": {
