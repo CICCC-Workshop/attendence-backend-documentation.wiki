@@ -6,7 +6,7 @@
   * authorization header needed
 
 response body sample
-```
+```json
 [
   [
     {
@@ -99,7 +99,7 @@ response body sample
   * authorization header needed
 
 request body sample
-```
+```json
 {
     "created_by": "633218ce558dd4d6970078a9", // id of user creating appointment
     "target_user": "63321859558dd4d6970078a0", // id of user being created appointment with
@@ -114,7 +114,7 @@ request body sample
   * authorization header needed
 
 response body sample
-```
+```json
 {
     "message": "appointment is now confirmed",
     "appointment": {
@@ -135,7 +135,7 @@ response body sample
   * authorization header needed
 
 response body sample
-```
+```json
 {
     "message": "appointment is now canceled",
     "appointment": {
