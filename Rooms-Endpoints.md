@@ -84,6 +84,24 @@ response body sample
 - method:"POST"
 - notes
   - authorization header needed
+  - send image to server by FormData and the keyname should be `photo`
+
+
+response data sample
+```json
+{
+    "room": {
+        "_id": "6334eaf064e8a6df4ed2221c",
+        "name": "Amazon Room",
+        "type": "classroom",
+        "floor": 3,
+        "description": "This room has AC",
+        "picture_url": "http://res.cloudinary.com/ditucvfmr/image/upload/v1664919008/attendance/rooms/6334eaf064e8a6df4ed2221c.png",
+        "total_seats": 30
+    },
+    "message": "room photo is updated successfully!!!"
+}
+```
 
 
 ### update room's information
