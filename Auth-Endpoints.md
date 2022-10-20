@@ -70,7 +70,7 @@ response body sample
 
 ### reset password
 * endpoint: `/forgot-password/:token`
-* method: "POST"
+* method: "GET"
 * notes
   * used inside email
   * user gets redirected on success
