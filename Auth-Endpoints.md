@@ -123,7 +123,7 @@ google gives us data like this
 ```
 
 request body sample (data = data from google)
-```json
+```javascript
 {
     "username": data.email,
     "full_name": data.name,
