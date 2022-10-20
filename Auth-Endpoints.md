@@ -108,14 +108,32 @@ response body sample
 * endpoint: `/google-signup`
 * method: "POST"
 
-request body sample
+google gives us data like this
+```json
+
+{
+        "email": "test@gmail.com",
+        "familyName": "familyName",
+        "givenName": "givenName",
+        "googleId": "109365793155475552621",
+        "imageUrl": "https://lh3.googleusercontent.com/a-/AFdZucqViaCqMgayeWhZv31daOZSLJLWiRqYktC6f0du=s96-c",
+        "name": "givenName familyName"
+        }
+
+```
+
+request body sample (data = data from google)
 ```json
 {
+    "username": data.email,
+    "full_name": data.name,
+    "password": data.googleId,
     "email": "jd@test.com"
-    "accessToken": "token from google"
+    "photo": data.imageUrl,
+    "accessToken": <token from google>,
 }
 ```
-response body sample
+response body sample 
 ```json
 {
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJ5b3NvbWExMi4yMkBnbWFpbC5jb20iLCJ1c2VySWQiOiI2MzRkZGFlZjQwYzNkZWM1OThmMjQyODEiLCJpYXQiOjE2NjYwNDY3MDMsImV4cCI6MTY4MzMyNjcwM30._ZnHHY7yMk96vNYgesfK2GP2B3PYuRsEtIE23KhBmJQ",
@@ -138,7 +156,7 @@ request body sample
 ```json
 {
     "email": "jd@test.com"
-    "accessToken": "token from google"
+    "accessToken": <token from google>
 }
 ```
 response body sample
