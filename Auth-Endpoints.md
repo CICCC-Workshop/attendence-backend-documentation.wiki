@@ -75,26 +75,22 @@ response body sample
   * used inside email
   * user gets redirected on success
 
-request body sample
-```json
-{
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
-}
+request query params
 ```
+token: token in the link sent with email
+```
+
+
 
 ### create new password
 * endpoint: `/new-password`
 * method: "POST"
 
-request query params
-```
-token: token in the link sent with email
-```
+
 request body sample
 ```json
 {
-    "_id": "633210456e4b9c4aacf9a451", // user id
-    "password", "john4321" // new password
+        "password", "john4321" // new password,     "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 }
 ```
 response body sample
