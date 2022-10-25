@@ -72,7 +72,6 @@ request body sample
 ```
 {
     "full_name": "john doe",
-    "email": "jd@test.com",
     "current_program": "WMAD",
     "social": "{
       "discord": "", // discord link
