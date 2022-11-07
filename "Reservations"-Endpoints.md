@@ -22,7 +22,7 @@ response body sample
         "user_id": "635858e0810663a41a538a61",
         "user": {
             "_id": "635858e0810663a41a538a61",
-            "role": [],
+            "role": ["teacher", "TA"],
             "full_name": "john doe",
             "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
         }
@@ -42,7 +42,7 @@ response body sample
         "user_id": "635858e0880663a41a538a61",
         "user": {
             "_id": "635858e0880663a41a538a61",
-            "role": [],
+            "role": ["teacher"],
             "full_name": "jane doe",
             "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
         }
@@ -72,7 +72,7 @@ response body sample
         "actual_end_date": "2023-10-21",
         "user": {
             "_id": "635858e0880663a41a538a61",
-            "role": [],
+            "role": ["teacher"],
             "full_name": "john doe",
             "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
         }
@@ -91,7 +91,7 @@ response body sample
         "actual_end_date": "2022-10-16",
         "user": {
             "_id": "635858e0880663a41a538a61",
-            "role": [],
+            "role": ["teacher", "TA"],
             "full_name": "john doe",
             "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
         }
