@@ -13,11 +13,19 @@ response body sample
         "type": "weekly",
         "room_id": "6334eaf064e8a6df4ed2221c",
         "status": "Pending",
-        "start_date": "2022-10-13",
-        "end_date": "2022-10-14",
+        "start_date": "2022-10-27",
+        "end_date": "2022-10-28",
         "start_time": "11:00",
         "end_time": "12:30",
-        "duration": 12,
+        "duration": 3,
+        "actual_end_date": "2022-11-10",
+        "user_id": "635858e0810663a41a538a61",
+        "user": {
+            "_id": "635858e0810663a41a538a61",
+            "role": [],
+            "full_name": "john doe",
+            "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
+        }
         "__v": 0
     },
     {
@@ -25,11 +33,19 @@ response body sample
         "type": "non-weekly",
         "room_id": "6334eaf064e8a6df4ed2221c",
         "status": "Pending",
-        "start_date": "2022-10-16",
-        "end_date": "2022-10-16",
-        "start_time": "13:00",
-        "end_time": "14:30",
-        "duration": null,
+        "start_date": "2022-11-04",
+        "end_date": "2022-11-04",
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "duration": 20,
+        "actual_end_date": "2023-03-17",
+        "user_id": "635858e0880663a41a538a61",
+        "user": {
+            "_id": "635858e0880663a41a538a61",
+            "role": [],
+            "full_name": "jane doe",
+            "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
+        }
         "__v": 0
     }
 ```
@@ -52,7 +68,14 @@ response body sample
         "end_date": "2022-10-14",
         "start_time": "11:00",
         "end_time": "12:30",
-        "duration": 12,
+        "duration": 2,
+        "actual_end_date": "2023-10-21",
+        "user": {
+            "_id": "635858e0880663a41a538a61",
+            "role": [],
+            "full_name": "john doe",
+            "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
+        }
         "__v": 0
     },
     {
@@ -65,6 +88,13 @@ response body sample
         "start_time": "13:00",
         "end_time": "14:30",
         "duration": null,
+        "actual_end_date": "2022-10-16",
+        "user": {
+            "_id": "635858e0880663a41a538a61",
+            "role": [],
+            "full_name": "john doe",
+            "photo": "http://res.cloudinary.com/ditucvfmr/image/upload/v1666737094/attendance/users/<file name>.jpg"
+        }
         "__v": 0
     }
 ```
@@ -102,6 +132,7 @@ response body example
         "_id": "6348972af6f24630e232b5c6",
         "type": "weekly",
         "room_id": "6334eaf024e8a6df4ed4421c",
+        "user_id": "633213adc903014ba5602932",
         "status": "Active",
         "start_date": "2022-10-11",
         "end_date": "2022-10-12",
