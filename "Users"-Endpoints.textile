@@ -1,6 +1,6 @@
 ## Users Endpoints
 ### get user info
-* endpoint: `/api/user/me`
+* endpoint: `/api/users/me`
 * method: "GET"
 * notes
   * authorization header needed
@@ -98,7 +98,7 @@ response body sample
 ```
 
 ### update user photo
-* endpoint: `/api/user/update-photo`
+* endpoint: `/api/users/update-photo`
 * method: "POST"
 * notes
   * authorization header needed
