@@ -63,7 +63,7 @@ response body sample
 ```
 
 ### update user info
-* endpoint: `/api/user/information-update`
+* endpoint: `/api/users/information-update`
 * method: "PUT"
 * notes
   * authorization header needed
